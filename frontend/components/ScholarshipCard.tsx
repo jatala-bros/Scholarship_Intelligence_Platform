@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { ArrowUpRight, CalendarDays, MapPin, ShieldCheck, Bookmark } from "lucide-react";
+import { Scholarship } from "@/lib/types";
+import { formatDate } from "@/lib/format";
+export function ScholarshipCard({ item, onSave }: { item: Scholarship; onSave?: (id: number) => void }) {
+  return <article className="scholarship-card"><div className="card-topline"><span className="eyebrow">{item.provider}</span>{item.is_demo ? <span className="demo-tag">Demo data</span> : item.is_verified ? <span className="verified-tag"><ShieldCheck size={13}/> Verified</span> : null}</div><h3><Link href={`/scholarships/${item.id}`}>{item.name}</Link></h3><div className="meta-row"><span><MapPin size={14}/>{item.host_country}</span><span><CalendarDays size={14}/>{formatDate(item.deadline)}</span></div><div className="tag-row">{item.degree_levels.slice(0,2).map(x=><span className="soft-tag" key={x}>{x}</span>)}<span className="soft-tag funding-tag">{item.funding_coverage.replaceAll("_", " ")}</span></div><div className="card-bottom"><Link href={`/scholarships/${item.id}`} className="text-link">View details <ArrowUpRight size={15}/></Link>{onSave && <button className="icon-button" aria-label="Save scholarship" onClick={()=>onSave(item.id)}><Bookmark size={17}/></button>}</div></article>;
+}

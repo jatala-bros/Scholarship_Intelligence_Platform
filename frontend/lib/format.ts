@@ -1,0 +1,2 @@
+export function formatDate(value: string | null | undefined): string { if (!value) return "Not specified"; const date = new Date(`${value.slice(0, 10)}T00:00:00`); return new Intl.DateTimeFormat("en", { day: "numeric", month: "short", year: "numeric" }).format(date); }
+export function titleCase(value: string): string { return value.replaceAll("_", " ").replace(/\b\w/g, (letter) => letter.toUpperCase()); }

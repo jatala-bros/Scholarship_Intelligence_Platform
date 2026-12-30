@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="auth-form-side" style={{minHeight:"100vh"}}><div className="auth-form"><p className="page-kicker">404 · Not found</p><h2>This page is not here.</h2><p>Check the address or return to your workspace.</p><Link href="/dashboard" className="btn btn-primary">Go to dashboard</Link></div></main>}

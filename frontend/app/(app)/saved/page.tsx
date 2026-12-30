@@ -1,0 +1,7 @@
+"use client";
+import { useEffect,useState } from "react";
+import { Bookmark } from "lucide-react";
+import { api } from "@/lib/api";
+import { Scholarship } from "@/lib/types";
+import { ScholarshipCard } from "@/components/ScholarshipCard";
+export default function SavedPage(){const [items,setItems]=useState<Scholarship[]>([]);const [error,setError]=useState("");async function load(){try{setItems(await api<Scholarship[]>("/scholarships/saved/list"));}catch(e){setError(e instanceof Error?e.message:"Sign in to view saved items");}}useEffect(()=>{load();},[]);async function remove(id:number){await api(`/scholarships/${id}/save`,{method:"DELETE"});load();}return <><div className="page-heading"><div><p className="page-kicker">Your shortlist</p><h1>Saved scholarships.</h1><p className="page-subtitle">Keep promising opportunities together while you compare requirements.</p></div></div>{error&&<div className="notice notice-info">{error}</div>}{items.length?<div className="scholarship-grid">{items.map(x=><div key={x.id}><ScholarshipCard item={x}/><button className="btn btn-secondary" style={{marginTop:7}} onClick={()=>remove(x.id)}>Remove from saved</button></div>)}</div>:<div className="panel empty-state"><Bookmark size={26}/><strong>Your shortlist is empty</strong><p>Save an opportunity from the directory to keep it here.</p></div>}</>}
