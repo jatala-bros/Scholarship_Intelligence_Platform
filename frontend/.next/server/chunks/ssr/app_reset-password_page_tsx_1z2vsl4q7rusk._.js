@@ -1,0 +1,3 @@
+module.exports=[36477,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/app/reset-password/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/app/reset-password/page.tsx","default");a.s(["default",0,b])},97821,a=>{"use strict";var b=a.i(36477);a.n(b)},60751,function(a){a.n(a.i(97821))}];
+
+//# sourceMappingURL=app_reset-password_page_tsx_1z2vsl4q7rusk._.js.map

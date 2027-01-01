@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+a:"/_next/static/chunks/29-oc8_5fysep.js"
+b:I[59665,["$2","$a"],"AppShell"]
+11:I[47257,["$2"],"ClientPageRoot"]
+12:"/_next/static/chunks/2qeblqsjxo939.js"
+13:I[40680,["$2","$a","$12"],"default"]
+16:I[97367,["$2"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+:HL["/_next/static/chunks/1tacju329ky9q.css","style"]
+8:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"Component":"$13","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2qeblqsjxo939.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$8"}}]]
+d:[["children",{"s":"notifications","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@e","v":"$f","s":"$8"},"c":"$Q10"}]]
+9:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/29-oc8_5fysep.js","async":true}]],["$","$Lb",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"auth-form-side","style":{"minHeight":"100vh"},"children":["$","div",null,{"className":"auth-form","children":[["$","p",null,{"className":"page-kicker","children":"404 · Not found"}],["$","h2",null,{"children":"This page is not here."}],["$","p",null,{"children":"Check the address or return to your workspace."}],["$","$L6",null,{"href":"/dashboard","className":"btn btn-primary","children":"Go to dashboard"}]]}]}],[]]}]}]]}],"p":"$@c","v":null,"s":"$8"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1tacju329ky9q.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"auth-form-side","style":{"minHeight":"100vh"},"children":["$","div",null,{"className":"auth-form","children":[["$","p",null,{"className":"page-kicker","children":"404 · Not found"}],["$","h2",null,{"children":"This page is not here."}],["$","p",null,{"children":"Check the address or return to your workspace."}],["$","$L6",null,{"href":"/dashboard","className":"btn btn-primary","children":"Go to dashboard"}]]}]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#137b63"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ScholarWise — Scholarship Intelligence Platform"}],["$","meta","1",{"name":"description","content":"Discover scholarships, understand eligibility, and manage your applications."}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$8"}},"u":"$@1f","b":"9Y9Nj95UROOE9KV3_PTnn"}
+14:{}
+15:"$10:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+18:null
+8:300
+1f:true
+8:C
+e:"$undefined"
+c:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+19:"$undefined"

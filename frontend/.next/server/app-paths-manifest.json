@@ -1,0 +1,19 @@
+{
+  "/(app)/admin/page": "app/(app)/admin/page.js",
+  "/(app)/applications/page": "app/(app)/applications/page.js",
+  "/(app)/assistant/page": "app/(app)/assistant/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/notifications/page": "app/(app)/notifications/page.js",
+  "/(app)/profile/page": "app/(app)/profile/page.js",
+  "/(app)/saved/page": "app/(app)/saved/page.js",
+  "/(app)/scholarships/[id]/page": "app/(app)/scholarships/[id]/page.js",
+  "/(app)/scholarships/page": "app/(app)/scholarships/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/forgot-password/page": "app/forgot-password/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/reset-password/page": "app/reset-password/page.js",
+  "/verify-email/page": "app/verify-email/page.js"
+}

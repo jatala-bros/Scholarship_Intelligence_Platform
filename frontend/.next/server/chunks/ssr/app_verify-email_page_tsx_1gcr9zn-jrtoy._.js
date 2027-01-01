@@ -1,0 +1,3 @@
+module.exports=[95173,a=>{"use strict";let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/app/verify-email/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/app/verify-email/page.tsx","default");a.s(["default",0,b])},51118,a=>{"use strict";var b=a.i(95173);a.n(b)},29153,function(a){a.n(a.i(51118))}];
+
+//# sourceMappingURL=app_verify-email_page_tsx_1gcr9zn-jrtoy._.js.map

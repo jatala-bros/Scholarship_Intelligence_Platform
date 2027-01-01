@@ -1,0 +1,19 @@
+{
+  "/(app)/admin/page": "/admin",
+  "/(app)/applications/page": "/applications",
+  "/(app)/assistant/page": "/assistant",
+  "/(app)/dashboard/page": "/dashboard",
+  "/(app)/notifications/page": "/notifications",
+  "/(app)/profile/page": "/profile",
+  "/(app)/saved/page": "/saved",
+  "/(app)/scholarships/[id]/page": "/scholarships/[id]",
+  "/(app)/scholarships/page": "/scholarships",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/forgot-password/page": "/forgot-password",
+  "/login/page": "/login",
+  "/page": "/",
+  "/register/page": "/register",
+  "/reset-password/page": "/reset-password",
+  "/verify-email/page": "/verify-email"
+}

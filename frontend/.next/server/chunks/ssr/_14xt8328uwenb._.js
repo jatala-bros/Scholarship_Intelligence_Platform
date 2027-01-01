@@ -1,0 +1,3 @@
+module.exports=[66188,a=>{"use strict";var b=a.i(7997),c=a.i(95936);a.s(["default",0,function(){return(0,b.jsx)("main",{className:"auth-form-side",style:{minHeight:"100vh"},children:(0,b.jsxs)("div",{className:"auth-form",children:[(0,b.jsx)("p",{className:"page-kicker",children:"404 · Not found"}),(0,b.jsx)("h2",{children:"This page is not here."}),(0,b.jsx)("p",{children:"Check the address or return to your workspace."}),(0,b.jsx)(c.default,{href:"/dashboard",className:"btn btn-primary",children:"Go to dashboard"})]})})}])},11857,(a,b,c)=>{"use strict";b.exports=a.r(24951).vendored["react-rsc"].ReactServerDOMTurbopackServer},2894,function(a){a.n(a.i(66188))}];
+
+//# sourceMappingURL=_14xt8328uwenb._.js.map
