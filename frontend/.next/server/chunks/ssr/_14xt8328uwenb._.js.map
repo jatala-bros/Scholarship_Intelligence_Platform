@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/not-found.tsx"],"sourcesContent":["import Link from \"next/link\";\nexport default function NotFound(){return <main className=\"auth-form-side\" style={{minHeight:\"100vh\"}}><div className=\"auth-form\"><p className=\"page-kicker\">404 · Not found</p><h2>This page is not here.</h2><p>Check the address or return to your workspace.</p><Link href=\"/dashboard\" className=\"btn btn-primary\">Go to dashboard</Link></div></main>}"],"names":["NotFound","className","style","minHeight","href"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBACe,SAASA,EAAW,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAKC,UAAU,iBAAiBC,MAAO,CAACC,UAAU,OAAO,WAAG,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIF,UAAU,sBAAY,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,uBAAc,oBAAmB,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAG,2BAA2B,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UAAE,mDAAkD,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAI,CAAA,CAACG,KAAK,aAAaH,UAAU,2BAAkB,wBAAmC"}},
+    {"offset": {"line": 0, "column": 531}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 561}, "map": {"version":3,"sources":["../../../../node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-server-dom-turbopack-server.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactServerDOMTurbopackServer\n"],"names":["module","exports","require","vendored","ReactServerDOMTurbopackServer"],"mappings":"AAAAA,EAAOC,OAAO,CACZC,EAAQ,CAAA,CAAA,IAAA,GACRC,QAAQ,CAAC,YAAY,CAAEC,6BAA6B","ignoreList":[0]}},
+    {"offset": {"line": 0, "column": 634}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 640}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 668}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
